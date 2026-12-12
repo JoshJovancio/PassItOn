@@ -1,0 +1,292 @@
+{
+  "pageW": 1920,
+  "profile": {
+    "pageH": 1080,
+    "accountCard": {
+      "x": 655,
+      "y": 287,
+      "w": 427,
+      "h": 513
+    },
+    "locationCard": {
+      "x": 1102,
+      "y": 287,
+      "w": 427,
+      "h": 513
+    },
+    "gpsBtn": {
+      "x": 1127,
+      "y": 470,
+      "w": 211,
+      "h": 36
+    },
+    "areaInput": {
+      "x": 1127,
+      "y": 544,
+      "w": 377,
+      "h": 46
+    },
+    "areaValue": "Sariharjo, Sleman Regency",
+    "slider": {
+      "x": 1127,
+      "y": 672,
+      "w": 377,
+      "h": 16
+    },
+    "sliderWrap": {
+      "x": 1127,
+      "y": 650,
+      "w": 377,
+      "h": 61
+    },
+    "saveLocBtn": {
+      "x": 1127,
+      "y": 731,
+      "w": 125,
+      "h": 44
+    }
+  },
+  "transactions": {
+    "incoming": {
+      "pageH": 1080,
+      "tablist": {
+        "x": 655,
+        "y": 287,
+        "w": 407,
+        "h": 44
+      },
+      "panel": {
+        "x": 0,
+        "y": 0,
+        "w": 0,
+        "h": 0
+      },
+      "acceptBtn": {
+        "x": 1355,
+        "y": 525,
+        "w": 71,
+        "h": 36
+      },
+      "rowCount": 2,
+      "rows": [
+        {
+          "index": 0,
+          "text": "Warm LED study desk lampCompletedRequested by Raka Wijaya · 1d agoNote: Cash on meetup, thanks!Transaction room",
+          "hasAccept": false,
+          "acceptBtn": null,
+          "x": 677,
+          "y": 408,
+          "w": 829,
+          "h": 90
+        },
+        {
+          "index": 1,
+          "text": "Minimalist oak bedside tableRequestedRequested by Maya Putri · 1d agoNote: Hi! I can pay Rp 180.000 cash upon meetup nea",
+          "hasAccept": true,
+          "acceptBtn": {
+            "x": 1355,
+            "y": 525,
+            "w": 71,
+            "h": 36
+          },
+          "x": 677,
+          "y": 498,
+          "w": 829,
+          "h": 90
+        }
+      ]
+    },
+    "outgoing": {
+      "pageH": 1080,
+      "rowCount": 2,
+      "rows": [
+        {
+          "index": 0,
+          "text": "Indoor plant starter trioIn meetingWith Nadia Santoso · 1d ago · Offering \"Catan strategy board game (complete)\"Transact",
+          "x": 677,
+          "y": 408,
+          "w": 829,
+          "h": 83
+        },
+        {
+          "index": 1,
+          "text": "35mm vintage film cameraAcceptedWith Raka Wijaya · 1d ago · 2 day rentalNote: Would love to borrow this for a weekend ph",
+          "x": 677,
+          "y": 491,
+          "w": 829,
+          "h": 90
+        }
+      ]
+    }
+  },
+  "post": {
+    "sale": {
+      "pageH": 1361,
+      "card": {
+        "x": 600,
+        "y": 196,
+        "w": 720,
+        "h": 949
+      },
+      "modeSelect": {
+        "x": 637,
+        "y": 537,
+        "w": 315,
+        "h": 46
+      },
+      "dropzone": {
+        "x": 637,
+        "y": 755,
+        "w": 646,
+        "h": 90
+      },
+      "gpsBox": {
+        "x": 637,
+        "y": 861,
+        "w": 646,
+        "h": 159
+      },
+      "publishBtn": {
+        "x": 1155,
+        "y": 1065,
+        "w": 128,
+        "h": 44
+      }
+    },
+    "rent": {
+      "pageH": 1443,
+      "card": {
+        "x": 600,
+        "y": 196,
+        "w": 720,
+        "h": 1031
+      },
+      "modeSelect": {
+        "x": 637,
+        "y": 537,
+        "w": 315,
+        "h": 46
+      },
+      "dropzone": {
+        "x": 637,
+        "y": 837,
+        "w": 646,
+        "h": 90
+      },
+      "gpsBox": {
+        "x": 637,
+        "y": 943,
+        "w": 646,
+        "h": 159
+      },
+      "publishBtn": {
+        "x": 1155,
+        "y": 1147,
+        "w": 128,
+        "h": 44
+      }
+    },
+    "exchange": {
+      "pageH": 1443,
+      "card": {
+        "x": 600,
+        "y": 196,
+        "w": 720,
+        "h": 1031
+      },
+      "modeSelect": {
+        "x": 637,
+        "y": 537,
+        "w": 315,
+        "h": 46
+      },
+      "dropzone": {
+        "x": 637,
+        "y": 837,
+        "w": 646,
+        "h": 90
+      },
+      "gpsBox": {
+        "x": 637,
+        "y": 943,
+        "w": 646,
+        "h": 159
+      },
+      "publishBtn": {
+        "x": 1155,
+        "y": 1147,
+        "w": 128,
+        "h": 44
+      }
+    },
+    "free": {
+      "pageH": 1361,
+      "card": {
+        "x": 600,
+        "y": 196,
+        "w": 720,
+        "h": 949
+      },
+      "modeSelect": {
+        "x": 637,
+        "y": 537,
+        "w": 315,
+        "h": 46
+      },
+      "dropzone": {
+        "x": 637,
+        "y": 755,
+        "w": 646,
+        "h": 90
+      },
+      "gpsBox": {
+        "x": 637,
+        "y": 861,
+        "w": 646,
+        "h": 159
+      },
+      "publishBtn": {
+        "x": 1155,
+        "y": 1065,
+        "w": 128,
+        "h": 44
+      }
+    }
+  },
+  "browseClosest": {
+    "pageH": 1321,
+    "banner": {
+      "x": 660,
+      "y": 369,
+      "w": 868,
+      "h": 38
+    },
+    "bannerText": "Showing approximate distances around Sariharjo, Sleman Regency (within 5 km)",
+    "sortSelect": {
+      "x": 1386,
+      "y": 423,
+      "w": 142,
+      "h": 36
+    },
+    "sortValue": "Closest to me",
+    "firstCard": {
+      "x": 660,
+      "y": 479,
+      "w": 201,
+      "h": 277
+    }
+  },
+  "exchangeModal": {
+    "x": 710,
+    "y": 308,
+    "w": 500,
+    "h": 465,
+    "sendBtn": {
+      "x": 1056,
+      "y": 699,
+      "w": 125,
+      "h": 44
+    },
+    "chosenItem": "Warm LED study desk lamp"
+  }
+}
