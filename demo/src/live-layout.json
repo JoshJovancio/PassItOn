@@ -1,0 +1,406 @@
+{
+  "pageW": 1920,
+  "browse": {
+    "pageH": 1321,
+    "nav": {
+      "x": 0,
+      "y": 36,
+      "w": 1920,
+      "h": 83
+    },
+    "searchBox": {
+      "x": 392,
+      "y": 291,
+      "w": 1136,
+      "h": 54
+    },
+    "searchInput": {
+      "x": 433,
+      "y": 302,
+      "w": 1015,
+      "h": 32
+    },
+    "filterPanel": {
+      "x": 392,
+      "y": 369,
+      "w": 240,
+      "h": 737
+    },
+    "radiusBlock": {
+      "x": 413,
+      "y": 790,
+      "w": 198,
+      "h": 91
+    },
+    "exchangeBtn": {
+      "x": 413,
+      "y": 596,
+      "w": 77,
+      "h": 31
+    },
+    "banner": {
+      "x": 660,
+      "y": 369,
+      "w": 868,
+      "h": 38
+    },
+    "bannerText": "Showing approximate distances around Sariharjo, Sleman Regency (within 5 km)",
+    "cards": [
+      {
+        "index": 0,
+        "file": "browse-card1.png",
+        "title": "LAPTOP ASUS ROG STRIX - G G513IC - R73587G -O11 9REYZEN7-4800H/8GB/512GB/RTX3050",
+        "href": "/listings/2f821da0-d16a-4504-9d03-480fddb62396",
+        "imgOk": false,
+        "x": 660,
+        "y": 479,
+        "w": 201,
+        "h": 277
+      },
+      {
+        "index": 1,
+        "file": "browse-card2.png",
+        "title": "Waterproof picnic blanket for two",
+        "href": "/listings/11111111-1111-4111-8111-111111111106",
+        "imgOk": true,
+        "x": 883,
+        "y": 479,
+        "w": 201,
+        "h": 277
+      },
+      {
+        "index": 2,
+        "file": "browse-card3.png",
+        "title": "Minimalist oak bedside table",
+        "href": "/listings/11111111-1111-4111-8111-111111111105",
+        "imgOk": true,
+        "x": 1105,
+        "y": 479,
+        "w": 201,
+        "h": 277
+      },
+      {
+        "index": 3,
+        "file": "browse-card4.png",
+        "title": "Warm LED study desk lamp",
+        "href": "/listings/11111111-1111-4111-8111-111111111109",
+        "imgOk": true,
+        "x": 1328,
+        "y": 479,
+        "w": 201,
+        "h": 277
+      },
+      {
+        "index": 4,
+        "file": "browse-card5.png",
+        "title": "Manual stainless burr coffee grinder",
+        "href": "/listings/11111111-1111-4111-8111-111111111107",
+        "imgOk": true,
+        "x": 660,
+        "y": 778,
+        "w": 201,
+        "h": 300
+      },
+      {
+        "index": 5,
+        "file": "browse-card6.png",
+        "title": "Heavyweight everyday canvas tote",
+        "href": "/listings/11111111-1111-4111-8111-111111111104",
+        "imgOk": true,
+        "x": 883,
+        "y": 778,
+        "w": 201,
+        "h": 300
+      },
+      {
+        "index": 6,
+        "file": "browse-card7.png",
+        "title": "Sunny yellow reading armchair",
+        "href": "/listings/11111111-1111-4111-8111-111111111101",
+        "imgOk": true,
+        "x": 1105,
+        "y": 778,
+        "w": 201,
+        "h": 300
+      },
+      {
+        "index": 7,
+        "file": "browse-card8.png",
+        "title": "Bundle of 3 UI & typography books",
+        "href": "/listings/11111111-1111-4111-8111-111111111108",
+        "imgOk": true,
+        "x": 1328,
+        "y": 778,
+        "w": 201,
+        "h": 300
+      }
+    ]
+  },
+  "listing": {
+    "pageH": 1080,
+    "photo": {
+      "x": 392,
+      "y": 196,
+      "w": 548,
+      "h": 493
+    },
+    "title": {
+      "x": 980,
+      "y": 240,
+      "w": 548,
+      "h": 108
+    },
+    "swapBox": {
+      "x": 980,
+      "y": 460,
+      "w": 548,
+      "h": 38
+    },
+    "sendBtn": {
+      "x": 980,
+      "y": 689,
+      "w": 160,
+      "h": 44
+    },
+    "modalBox": {
+      "x": 710,
+      "y": 308,
+      "w": 500,
+      "h": 465
+    }
+  },
+  "home": {
+    "pageH": 2704,
+    "heroCardIndex": 6,
+    "cards": [
+      {
+        "index": 0,
+        "file": "home-card1.png",
+        "title": "LAPTOP ASUS ROG STRIX - G G513IC - R73587G -O11 9REYZEN7-4800H/8GB/512GB/RTX3050",
+        "href": "/listings/2f821da0-d16a-4504-9d03-480fddb62396",
+        "imgOk": false,
+        "x": 392,
+        "y": 1073,
+        "w": 268,
+        "h": 349
+      },
+      {
+        "index": 1,
+        "file": "home-card2.png",
+        "title": "Waterproof picnic blanket for two",
+        "href": "/listings/11111111-1111-4111-8111-111111111106",
+        "imgOk": true,
+        "x": 682,
+        "y": 1073,
+        "w": 268,
+        "h": 349
+      },
+      {
+        "index": 2,
+        "file": "home-card3.png",
+        "title": "Minimalist oak bedside table",
+        "href": "/listings/11111111-1111-4111-8111-111111111105",
+        "imgOk": true,
+        "x": 971,
+        "y": 1073,
+        "w": 268,
+        "h": 349
+      },
+      {
+        "index": 3,
+        "file": "home-card4.png",
+        "title": "Warm LED study desk lamp",
+        "href": "/listings/11111111-1111-4111-8111-111111111109",
+        "imgOk": true,
+        "x": 1261,
+        "y": 1073,
+        "w": 268,
+        "h": 349
+      },
+      {
+        "index": 4,
+        "file": "home-card5.png",
+        "title": "Manual stainless burr coffee grinder",
+        "href": "/listings/11111111-1111-4111-8111-111111111107",
+        "imgOk": true,
+        "x": 392,
+        "y": 1444,
+        "w": 268,
+        "h": 349
+      },
+      {
+        "index": 5,
+        "file": "home-card6.png",
+        "title": "Heavyweight everyday canvas tote",
+        "href": "/listings/11111111-1111-4111-8111-111111111104",
+        "imgOk": true,
+        "x": 682,
+        "y": 1444,
+        "w": 268,
+        "h": 349
+      },
+      {
+        "index": 6,
+        "file": "home-card7.png",
+        "title": "Sunny yellow reading armchair",
+        "href": "/listings/11111111-1111-4111-8111-111111111101",
+        "imgOk": true,
+        "x": 971,
+        "y": 1444,
+        "w": 268,
+        "h": 349
+      },
+      {
+        "index": 7,
+        "file": "home-card8.png",
+        "title": "Bundle of 3 UI & typography books",
+        "href": "/listings/11111111-1111-4111-8111-111111111108",
+        "imgOk": true,
+        "x": 1261,
+        "y": 1444,
+        "w": 268,
+        "h": 349
+      }
+    ]
+  },
+  "room": {
+    "pageH": 1345,
+    "url": "/transactions/22222222-2222-4222-8222-222222222203",
+    "title": {
+      "x": 392,
+      "y": 226,
+      "w": 484,
+      "h": 50
+    },
+    "chatSection": {
+      "x": 392,
+      "y": 324,
+      "w": 796,
+      "h": 814
+    },
+    "chatHeader": {
+      "x": 393,
+      "y": 325,
+      "w": 794,
+      "h": 73
+    },
+    "aside": {
+      "x": 1208,
+      "y": 324,
+      "w": 320,
+      "h": 814
+    },
+    "handoffPlan": {
+      "x": 1229,
+      "y": 648,
+      "w": 278,
+      "h": 79
+    },
+    "stepper": {
+      "x": 1229,
+      "y": 743,
+      "w": 278,
+      "h": 180
+    },
+    "msgBlocks": [
+      {
+        "tag": "div",
+        "text": "Private handoff chat between participants",
+        "x": 413,
+        "y": 418,
+        "w": 754,
+        "h": 17
+      },
+      {
+        "tag": "div",
+        "text": "Nadia SantosoLovely meeting you! Thanks for the board game—enjoy the little plants! Feel free to hit",
+        "x": 413,
+        "y": 447,
+        "w": 588,
+        "h": 98
+      },
+      {
+        "tag": "div",
+        "text": "Sure03:16 AM",
+        "x": 1083,
+        "y": 557,
+        "w": 84,
+        "h": 60
+      }
+    ]
+  },
+  "roomChat": {
+    "pageH": 1296,
+    "url": "/transactions/22222222-2222-4222-8222-222222222202",
+    "chatSection": {
+      "x": 392,
+      "y": 324,
+      "w": 796,
+      "h": 765
+    },
+    "aside": {
+      "x": 1208,
+      "y": 324,
+      "w": 320,
+      "h": 765
+    },
+    "msgBlocks": [
+      {
+        "tag": "div",
+        "text": "Private handoff chat between participants",
+        "x": 413,
+        "y": 418,
+        "w": 754,
+        "h": 17
+      },
+      {
+        "tag": "div",
+        "text": "Raka WijayaHey! Accepted your rental request for the 35mm camera. Where works best to meet in Sagan?",
+        "x": 413,
+        "y": 447,
+        "w": 553,
+        "h": 78
+      },
+      {
+        "tag": "div",
+        "text": "Thanks Raka! How about the coffee shop courtyard near Sagan intersection tomorrow at 4 PM?01:40 AM",
+        "x": 611,
+        "y": 538,
+        "w": 556,
+        "h": 60
+      },
+      {
+        "tag": "div",
+        "text": "Raka WijayaSounds great! Go ahead and propose & lock the meeting schedule on the right panel wheneve",
+        "x": 413,
+        "y": 610,
+        "w": 588,
+        "h": 98
+      },
+      {
+        "tag": "div",
+        "text": "Sure!02:03 AM",
+        "x": 1081,
+        "y": 720,
+        "w": 86,
+        "h": 60
+      },
+      {
+        "tag": "div",
+        "text": "See you later02:03 AM",
+        "x": 1065,
+        "y": 792,
+        "w": 102,
+        "h": 60
+      },
+      {
+        "tag": "div",
+        "text": "Raka WijayaSure05:54 AM",
+        "x": 413,
+        "y": 864,
+        "w": 89,
+        "h": 78
+      }
+    ]
+  }
+}
